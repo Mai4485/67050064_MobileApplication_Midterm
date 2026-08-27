@@ -12,10 +12,11 @@
     <TextView
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
         android:layout_marginBottom="24dp"
         android:gravity="center"
         android:text="@string/title_book_room"
-        android:textColor="@color/label_pink"
+        android:textColor="@color/label_red"
         android:textSize="36sp"
         android:textStyle="bold" />
 
@@ -84,8 +85,9 @@
         android:id="@+id/btnBook"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
         android:layout_gravity="center_horizontal"
-        android:backgroundTint="@color/button_teal"
+        android:background="@drawable/button_pill"
         android:paddingStart="32dp"
         android:paddingTop="12dp"
         android:paddingEnd="32dp"

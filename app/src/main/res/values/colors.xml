@@ -2,6 +2,7 @@
 <resources>
     <!-- Activity1 -->
     <color name="cream_bg">#FDF6EC</color>
+    <color name="label_red">#D32F2F</color>
     <color name="label_pink">#E91E8C</color>
     <color name="button_teal">#26A69A</color>
     <color name="white">#FFFFFF</color>
