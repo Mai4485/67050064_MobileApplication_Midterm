@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Activity1 -->
+    <color name="cream_bg">#FDF6EC</color>
+    <color name="label_pink">#E91E8C</color>
+    <color name="button_teal">#26A69A</color>
+    <color name="white">#FFFFFF</color>
+    <color name="input_border">#D7C9B8</color>
+
+    <!-- Activity2 -->
+    <color name="confirm_pink">#EC407A</color>
+    <color name="confirm_yellow">#FFC107</color>
+    <color name="confirm_blue">#42A5F5</color>
+</resources>

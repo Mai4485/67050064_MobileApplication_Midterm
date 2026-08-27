@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".BookingConfirmActivity">
+
+    <!-- รูปพื้นหลัง -->
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_margin="16dp"
+        android:contentDescription="@null"
+        android:scaleType="centerCrop"
+        android:src="@drawable/room" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="32dp"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <!-- Booking Confirmed! -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="32dp"
+            android:gravity="center_horizontal"
+            android:text="@string/title_booking_confirmed"
+            android:textColor="@color/confirm_pink"
+            android:textSize="90sp"
+            android:textStyle="bold" />
+
+        <!-- ชื่อผู้จอง -->
+        <TextView
+            android:id="@+id/tvGuestName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:textColor="@color/confirm_yellow"
+            android:textSize="40sp"
+            android:textStyle="italic"
+            tools:text="Emma" />
+
+        <!-- ห้องที่จอง -->
+        <TextView
+            android:id="@+id/tvRoomName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:textColor="@color/confirm_yellow"
+            android:textSize="40sp"
+            android:textStyle="italic"
+            tools:text="Room 101" />
+
+        <!-- From ชื่อผู้จอง -->
+        <TextView
+            android:id="@+id/tvFrom"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@color/confirm_blue"
+            android:textSize="40sp"
+            android:textStyle="bold"
+            tools:text="From Emma" />
+
+    </LinearLayout>
+
+</FrameLayout>

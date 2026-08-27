@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Room Booking</string>
+    <!--  Activity1: ฟอร์มจองห้อง  -->
+    <string name="title_book_room">Book a Room</string>
+    <string name="label_name">Name:</string>
+    <string name="label_date">Date:</string>
+    <string name="label_room">Room:</string>
+    <string name="hint_name">Enter Your Name</string>
+    <string name="hint_date">Ex. 25-08-2568</string>
+    <string name="hint_room">Enter Room Name</string>
+    <string name="btn_book">Book</string>
+    <!--  Activity2: ยืนยันการจอง  -->
+    <string name="title_booking_confirmed">Booking\nConfirmed!</string>
+    <string name="from_label_format">From %1$s</string>
+</resources>
